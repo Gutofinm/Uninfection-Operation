@@ -1,0 +1,11 @@
+{
+  "$GMNotes":"v2",
+  "%Name":"Muehehehe",
+  "name":"Muehehehe",
+  "parent":{
+    "name":"Anotações",
+    "path":"folders/Unused/Anotações.yy",
+  },
+  "resourceType":"GMNotes",
+  "resourceVersion":"2.0",
+}

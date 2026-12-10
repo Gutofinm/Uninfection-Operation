@@ -1,0 +1,4 @@
+build/
+*.yyz
+*.resource_order
+*.yy~

@@ -1,0 +1,1 @@
+if global.Nerves > 999 global.Nerves = 999

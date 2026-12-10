@@ -1,0 +1,1 @@
+if global.BloodClots > 999 global.BloodClots = 999

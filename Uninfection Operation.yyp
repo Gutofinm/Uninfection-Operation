@@ -70,6 +70,7 @@
     {"id":{"name":"ActualGameIThink","path":"rooms/ActualGameIThink/ActualGameIThink.yy",},},
     {"id":{"name":"RoundScreen","path":"rooms/RoundScreen/RoundScreen.yy",},},
     {"id":{"name":"StartingScreen","path":"rooms/StartingScreen/StartingScreen.yy",},},
+    {"id":{"name":"Snd_death","path":"sounds/Snd_death/Snd_death.yy",},},
     {"id":{"name":"Snd_Kill","path":"sounds/Snd_Kill/Snd_Kill.yy",},},
     {"id":{"name":"Snd_RoundStart","path":"sounds/Snd_RoundStart/Snd_RoundStart.yy",},},
     {"id":{"name":"Spr_AbsoluteNothingness","path":"sprites/Spr_AbsoluteNothingness/Spr_AbsoluteNothingness.yy",},},

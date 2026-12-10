@@ -1,4 +1,5 @@
 global.LifeForce = 5
+preto = false
 
 if x  = 1
 {

@@ -49,5 +49,10 @@ if global.LifeForce = 1 and x = 256 or global.LifeForce > 1 and x = 256
 
 if global.LifeForce < 1 and x = 256
 {
+	if preto == false
+	{
+		instance_create_depth(0, 0, -998, Obj_Hellodarknessmyolderfriend)
+		preto = true
+	}
 	sprite_index = Spr_DeadForce_Brains
 }
